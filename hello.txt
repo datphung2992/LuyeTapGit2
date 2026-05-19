@@ -1,0 +1,17 @@
+Hello World, I'm Coding.
+
+Git: là 1 hệ thống quản lý phiên bản
+Repository (Kho lưu trữ): là nơi lưu trữ mã nguồn, lịch sử thay đổi và các thông tin liên quan đến git.
+Staging area : là 1 vùng nhớ kiểm tra trước khi commit (đánh dấu phiên bản)
+
+Các lệnh thường sử dụng:
+git init : khởi tạo  Repository local(.git)
+git add<tên_file> : đẩy các thay đổi từ word folder và vào staging area. (git add . : đẩy tất cả thay đổi vào stagin area)
+git commit -m "<nội_dung_commit>"
+Tạo Repo trên Github
+git remote add origin :
+git push origin master :
+
+Note: lệnh git init và git add dùng 1 lần
+
+Work Folder(Dự án)  |  Staging area  |  Repository Local(khu lưu trữ trên máy tính)  | Repository Github (khu lưu trữ trên github)
