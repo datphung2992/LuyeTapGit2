@@ -7,7 +7,7 @@ Staging area : là 1 vùng nhớ kiểm tra trước khi commit (đánh dấu ph
 Các lệnh thường sử dụng:
 git init : khởi tạo  Repository local(.git)
 git add<tên_file> : đẩy các thay đổi từ word folder và vào staging area. (git add . : đẩy tất cả thay đổi vào stagin area)
-git commit -m "<nội_dung_commit>"
+git commit -m "<nội_dung_commit>" : Ver 管理、repository local 保存
 Tạo Repo trên Github
 git remote add origin :
 git push origin master :
